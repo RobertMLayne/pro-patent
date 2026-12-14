@@ -1,0 +1,14 @@
+# Python runtime and test caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local environments and settings
+.venv/
+venv/
+.env
+.env.local
+
+# Default batch output
+/out/
